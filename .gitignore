@@ -5,5 +5,7 @@ node_modules
 # Build directory
 public/
 .DS_Store
-entries
+src/entries/*
 dayone
+99-assets/
+agent-memory.md
